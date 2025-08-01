@@ -1,0 +1,19 @@
+body{
+  background-color: crimson;
+  transition: all;
+  transition-duration: 4ms;
+  transition-delay: 1ms;
+  transition-timing-function: ease-in-out;
+  transform-style: preserve-3d;
+  text-align: center;
+  padding: 30px;
+
+}
+
+
+body:hover{
+  background-color:aqua;
+  text-align: unset;
+  
+}
+
